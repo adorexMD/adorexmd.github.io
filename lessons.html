@@ -1,0 +1,258 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IlluminAI | Lessons</title>
+ <style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to bottom, #0b1f6d, #020819);
+        color: white;
+    }
+    nav{
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+        padding:12px 40px;
+        background-color: #0b1120;
+    }
+    .logo img{
+        height: 40px;
+    }
+    .menu a{
+        color: white;
+        text-decoration: none;
+        margin: 0 20px;
+        font-weight:bold;
+    }
+    .current{
+        color:#7c6ab8;
+    }
+    .container{
+        max-width: 100%;
+        margin:auto;
+       
+        height: 100%;
+    }
+    h1{
+        text-align:center;
+        color:#facc15;
+        margin-bottom: 40px;
+    }
+    .module{
+        background-color: #111827;
+        border-radius:12px;
+        padding:25px;
+        margin-bottom:25px;
+    }
+    .module h2{
+        color:#38bdf8;
+    }
+    button{
+        background-color: #facc15;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    button:hover{
+        background-color: #eab308;
+    }
+   .sky{
+        position:relative;
+        width:100%;
+        max-width:800px;
+        margin:auto;
+    }
+    .star{
+        position:absolute;
+        width:70px;
+        height:70px;
+        background:#facc15;
+        border-radius:50%;
+
+        box-shadow:
+        0 0 10px #facc15,
+        0 0 20px #facc15,
+        0 0 40px #facc15;
+        color:#111827;
+        font-weight:bold;
+        
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+    .star1{
+        left: 100px;
+        top: 150px;
+    }
+    .line{
+            position:absolute;
+            height: 3px;
+            background:white;
+            box-shadow:0 0 8px white;
+        }
+    .line1{
+        left: 120px;
+        top: 110px;
+        width: 235px;
+    transform: rotate(-35deg);
+    }
+    .line2{
+        left: 360px;
+        top: 100px;
+        width: 190px;
+    transform: rotate(38deg);
+    }
+     .line3{
+        left: 140px;
+        top: 270px;
+        width: 235px;
+    transform: rotate(35deg);
+    }
+    .line4{
+        left: 390px;
+        top: 260px;
+        width: 190px;
+    transform: rotate(-42deg);
+    }
+   
+    .star2{
+        left: 320px;
+        top: 0px;
+    }
+    .star3{
+        left: 520px;
+        top: 140px;
+    }
+    .star4{
+        left: 350px;
+        top: 300px;
+    }
+    .star:hover{
+        transform: scale(1.1);
+        box-shadow:
+        0 0 20px #facc15,
+        0 0 40px #facc15,
+        0 0 80px #facc15;
+    }
+    .module-description{
+        max-width: 700px;
+        margin: 20px auto 60px auto;
+        color:white;
+        font-size:18px;
+        line-height:1.6;
+        text-align: center;
+    }
+     /* Style for elements that trigger a popup */
+    .popup-trigger {
+      text-decoration: underline dotted;
+      cursor: pointer;
+      color: #0056b3;
+    }
+
+    /* Single shared popup container */
+    #shared-popup {
+      display: none;
+      position: fixed;
+      background-color: #333;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+      max-width: 250px;
+      z-index: 1000;
+      pointer-events: none; /* Prevents the popup from blocking mouse events */
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      transform: translate(-50%, -100%); /* Centers horizontally above target */
+    }
+    
+ </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html"
+        class="logo">
+            <img src="IlluminAIlogo.png" alt="Logo">
+        </a>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="lessons.html" class="current">Lessons</a>
+            <a href="progress.html">Progress</a>
+        </div>
+    </nav>
+    <div class="container">
+        <h1>Module 1: Fundamental AI Concepts</h1>
+        <p class="module-description">The Orion Constellation introduces the foundations of Artificial Intelligence. Students will learn what AI is, how machine learning works, how neural networks process info, and how AI impacts daily life.</p>
+         
+   
+        <div class="sky">
+                <div class="line line1"></div>
+                <div class="line line2"></div>
+                <div class="line line3"></div>
+                <div class="line line4"></div>
+                
+                <div id="1.1"></div>
+                <a href="#"
+                class="star star1"><span class="popup-trigger" data-popup="What is AI? :
+                 AI (Artificial Intelligence) allows technology to perform tasks that would require human intelligence.
+                  It learns from large amounts of data and uses patterns in that data to make predictions, produce responses, and complete tasks. 
+">1.1</span></a>
+                <p class="labellabel1">What is AI?</p>
+                 <a href="#"
+                class="star star2"><span class="popup-trigger" data-popup="Neural Networks:
+
+Neural Networks are computer systems inspired by the way the human brain processes information. They help computers recognize patterns, learn from data, and make predictions. There are three main layers: the Input Layer, Hidden Layer(s), and the Output Layer. The Input Layer receives information, like an image or text. The Hidden Layer(s) processes information 
+">1.2</span></a>
+                <p class="labellabel2">Machine Learning</p>
+                 <a href="#"
+                class="star star3"><span class="popup-trigger" data-popup="Machine Learning:
+
+Machine Learning is a branch of Artificial Intelligence that allows computers to learn from data and improve their performance without being specifically programmed for every task. Machine Learning works by collecting data, finding patterns, and making predictions. There are three major types: Supervised Learning, Unsupervised Learning, and Reinforcement Learning. Supervised Learning means to learn from labeled data, such as identifying spam emails. Unsupervised Learning finds patterns in unlabeled data, like grouping customers by interests. Reinforcement Learning learns through rewards and feedback, a concept similar to training a computer to play a game. 
+">1.3</span></a>
+                <p class="labellabel3">Neural Networks</p>
+                 <a href="#"
+                class="star star4"><span class="popup-trigger" data-popup="AI in Daily Life:
+
+AI is used in everyday life and constantly aids technology to be smarter, faster, and convenient. AI is used in voice assistants, like Siri, Alexa, or Google Assistant. It recognizes speech, and understands requests, and responds to questions. It is also used in Entertainment, such as Netflix or Spotify, by analyzing views and listening patterns to recommend content. A common one, facial recognition, uses AI to recognize features and identify faces. 
+">1.4</span></a>
+                <p class="labellabel4">AI in Daily Life</p>
+
+                <div id="shared-popup"></div>
+            </div>
+    </div>
+   
+    <script>
+        function completeModule(moduleNum) {
+            localStorage.setItem("module"+moduleNum,"complete:");
+            alert("Constellation completed!");
+        }
+
+    </script>
+    <script>
+    const popup = document.getElementById('shared-popup');
+    const triggers = document.querySelectorAll('.popup-trigger');
+
+    triggers.forEach(trigger => {
+      trigger.addEventListener('mouseenter', () => {
+        // 1. Grab the text from the hovered element's data attribute
+        popup.textContent = trigger.getAttribute('data-popup');
+        popup.style.display = 'block';
+
+        // 2. Calculate position directly above the hovered element
+        const rect = trigger.getBoundingClientRect();
+        popup.style.left = `${rect.left + rect.width / 2}px`;
+        popup.style.top = `${rect.top - 8}px`; // 8px gap above the text
+      });
+
+      trigger.addEventListener('mouseleave', () => {
+        popup.style.display = 'none';
+      });
+    });
+  </script>
+
+</body>
+</html>
